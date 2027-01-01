@@ -8,6 +8,7 @@
     {"name": "FalconariIronNTC", "initial_good": null},
     {"name": "FalconariIronNT2", "initial_good": null},
     {"name": "FalconariIronTot", "initial_good": null},
-    {"name": "FishermansIronTM", "initial_good": null}
+    {"name": "FalconariIronTM", "initial_good": null},
+    {"name": "FishermansIron", "initial_good": null}
   ]
 }
