@@ -2,45 +2,12 @@
   "preferred_region": null,
   "low_stock_threshold": 64,
   "shops": [
-    {
-      "name": "FalconariIronNR",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariIronFE",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariIronHC",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariIronNTC",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariIronNT2",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariIronTot",
-      "initial_good": null
-    },
-    {
-      "name": "FishermansIronTM",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariSupply",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariSupply2",
-      "initial_good": null
-    },
-    {
-      "name": "FalconariSupply3",
-      "initial_good": null
-    }
+    {"name": "FalconariIronNR", "initial_good": null},
+    {"name": "FalconariIronFE", "initial_good": null},
+    {"name": "FalconariIronHC", "initial_good": null},
+    {"name": "FalconariIronNTC", "initial_good": null},
+    {"name": "FalconariIronNT2", "initial_good": null},
+    {"name": "FalconariIronTot", "initial_good": null},
+    {"name": "FishermansIronTM", "initial_good": null}
   ]
 }
